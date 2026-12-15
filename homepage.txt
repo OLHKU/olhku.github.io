@@ -30,6 +30,16 @@ git bash
 
 https://docs.github.com/en/pages/quickstart
 
+
+
+
+[https://www.marriott.com/en-us/hotels/hkgcy-courtyard-hong-kong/overview/ Courtyard by Marriott Hong Kong]
+- [https://www.shangri-la.com/en/hotels/jen/hongkong/westerndistrict/stay/?entrytracking=PAIDSEARCH-GOOGLE-HKCOE&WT.mc_id=HKCOE-THHK_202608_HK_SEM_GOS_AON_Brand-Core_AON2026-RMBK_EN-Text%20Ad-RoomOffer%2F&gclsrc=aw.ds&gad_source=1&gad_campaignid=23299812613&gbraid=0AAAABCJKvwZaKlRRPn6518gpkokDC5UYF&gclid=Cj0KCQiAxP7YBhDGARIsAGY43cM2lbiJLqg7eNiiif7nSFBFaDffOfodov24osg5VxRzpBnRefvSTyUaAmLqEALw_wcB JEN Hong Kong by Shangri-La]
+- [https://www.bookstaygo.com/s/best-western-plus-hotel-hong-kong?utm_medium=cpc&utm_source=google&utm_campaign=23759489665&utm_term=Cj0KCQiAxP7YBhDGARIsAGY43cPSe6nslZc9rPHCW83_OC6g1goANsebl8aRx150BcoA1PY4yNy6fZ4aAgqTEALw_wcB&utm_adgroup=198467865267&gad_source=1&gad_campaignid=23759489665&gbraid=0AAAAA9-PDQTqeStS2clQJRtU2mx5U_rmb&gclid=Cj0KCQiAxP7YBhDGARIsAGY43cPSe6nslZc9rPHCW83_OC6g1goANsebl8aRx150BcoA1PY4yNy6fZ4aAgqTEALw_wcB&bbset=1 Best Western Plus Hotel Hong Kong]
+- Oasis Aurum 181 Hotel
+ 
+
+
 https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview?tx_rsmavhsolr_solrview%5BpPersonId%5D=1203562&cHash=3ceafd72df0adfba08344809df66d4b8
 
 . S. Fu, Y. Lei, Q. Cao, X. Tian and D. Tao. \"[https://openreview.net/forum?id=8E5Yazboyh Sharper Bounds for Uniformly Stable Algorithms with Stationary Mixing Process]\". In International Conference on Learning Representations, (to appear) 2023.
