@@ -1,0 +1,25 @@
+Go there: https://docs.github.com/en/pages/quickstart
+Important: the name of repository should be name.github.io
+
+
+git add: add some documents to the path
+git pull: 
+git push: push it to the homepage
+python2 jemdoc.py index.jemdoc
+
+
+echo "# olhku.github.io" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/OLHKU/olhku.github.io.git
+git push -u origin main
+
+if you create an index.html, then you go to https://olhku.github.io/index
+
+
+
+git add .
+git commit -m '1'
+git push
