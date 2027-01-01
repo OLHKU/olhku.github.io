@@ -10,3 +10,7 @@
 ~~~
 
 
+~~~
+{}{raw}
+<embed src="booklet.pdf" width="300%" height="666px" type="application/pdf">
+~~~
