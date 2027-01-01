@@ -1,0 +1,9 @@
+# jemdoc: menu{MENU}{index.html}, nofooter
+==ICOL 2027: Booklet 
+
+
+
+~~~
+{}{raw}
+<embed src="booklet.pdf" width="300%" height="666px" type="application/pdf">
+~~~
